@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo List</title>
+<link rel="stylesheet" href="todo.css">
+</head>
+
+<body>
+
+    <input type="text" id="taskInput" placeholder="TODO">
+    <button id="btnaddtodo">ADD TODO</button>
+    <div id="container"></div>
+
+    <script src="todo.js"></script>
+
+</body>
+
+</html>
+
+
+<!-- <!DOCTYPE html>
+// <html lang="en">
+
+// <head>
+//     <meta charset="UTF-8">
+//     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+//     <title>Todo List</title>
+// </head>
+
+// <body>
+//     <input type="text" id="taskInput" placeholder="TODO">
+//     <button id="btnaddtodo">ADD TODO</button>
+//     <div id="container"></div>
+
+//     <script>
+
+//         let taskarr = []
+//         let editIndex = null
+
+//         let taskInput = document.getElementById("taskInput")
+//         const btnaddtodo = document.getElementById("btnaddtodo")
+//         const container = document.getElementById("container")
+//         const done = document.getElementById("done")
+
+//         function rendertask() {
+//             container.textContent = ""
+//             for (let i = 0; i < taskarr.length; i++) {
+//                 const card = document.createElement("div")
+//                 let work = document.createElement("p")
+//                 let result = document.createElement("p")
+//                 const deleteBtn = document.createElement("button")
+//                 const editBtn = document.createElement("button")
+//                 const closed = document.createElement("button")
+
+//                 deleteBtn.textContent = "Delete"
+//                 editBtn.textContent = "Edit"
+//                 closed.textContent = "Done"
+
+//                 work.textContent = taskarr[i].todo
+//                 result.textContent = taskarr[i].done
+
+//                 closed.addEventListener("click", function(){
+//                     taskarr[i].done = !taskarr[i].done;
+//                     editIndex = i
+//                     rendertask
+//                 })
+
+//                 editBtn.addEventListener("click", function () {
+//                     taskInput.value = taskarr[i].todo
+//                     editIndex = i
+//                     rendertask()
+//                 })
+
+//                 deleteBtn.addEventListener("click", function () {
+//                     taskarr.splice(i, 1)
+//                     rendertask()
+//                 })
+
+//                 card.append(work,result, deleteBtn, editBtn,closed)
+//                 container.append(card)
+//             }
+//         }
+
+//         btnaddtodo.addEventListener("click", function () {
+//             if (editIndex === null) {
+//                 taskarr.push(
+//                     {
+//                         todo: taskInput.value,
+//                         done: false
+//                     }
+//                 )
+//             } else {
+//                 taskarr[editIndex].todo = taskInput.value
+//                 taskarr[editIndex].done
+//                 editIndex = null
+//             }
+//             taskInput.value = ""
+//             rendertask()
+//         })
+//     </script>
+// </body>
+
+// </html> -->

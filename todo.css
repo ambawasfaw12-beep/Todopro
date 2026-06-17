@@ -1,0 +1,48 @@
+        .done {
+            text-decoration: line-through;
+            color: gray;
+        }
+
+        .card {
+            display: flex;
+            gap: 1em;
+            padding: 1em;
+            width: 500px;
+
+        }
+
+        .delete {
+            background: red;
+            border: none;
+            border: 10px;
+            padding: 1em 2em;
+            color: white;
+            border-radius: 5px;
+        }
+
+        .edit {
+            background: green;
+            border: none;
+            border: 10px;
+            padding: 1em 2em;
+            color: white;
+            border-radius: 5px;
+        }
+
+        .dones {
+            background: lightblue;
+            border: none;
+            border: 10px;
+            padding: 1em 2em;
+            color: white;
+            border-radius: 5px;
+        }
+
+        .clear {
+            background: yellow;
+            border: none;
+            border: 10px;
+            padding: 1em 2em;
+            color: rgb(163, 163, 163);
+            border-radius: 5px;
+        }
